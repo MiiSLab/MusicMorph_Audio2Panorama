@@ -2,6 +2,9 @@
 
 An intelligent system that transforms audio input into immersive 360-degree panoramic environments. By bridging audio analysis, Large Language Models (LLMs), and Latent Diffusion Models, this system generates visual scenes that perfectly align with the atmosphere, style, and rhythm of the music.
 
+## Visual Pamoramas by Music Genre
+![Music Style to Panorama Demo](audio2pano.gif)
+
 ## Overview
 
 This project aims to create a synesthetic experience where visual environments react to auditory stimuli. The system analyzes uploaded music tracks to extract core features (such as rhythm and genre), enriches these features into descriptive visual prompts using GPT-4, and finally generates high-fidelity 360° panoramic images using the Diffusion360 model.
@@ -15,8 +18,7 @@ Additionally, the system provides a **Scene Editing Module**, allowing users to 
 * **360° Immersion**: Generates seamless 360-degree panoramic images suitable for VR environments or panoramic viewers.
 * **Customizable Scene Editing**: Supports direct text input for users to define specific scenes or modify generated concepts manually.
 
-## Visual Pamoramas by Music Genre
-![Music Style to Panorama Demo](audio2pano.gif)
+
 
 ## System Workflow
 
